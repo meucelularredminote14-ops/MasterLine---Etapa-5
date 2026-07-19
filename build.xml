@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="MasterLine" default="default" basedir=".">
+    <description>Sistema de Gestão de Painéis Elétricos — MasterLine</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
